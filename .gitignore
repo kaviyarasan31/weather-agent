@@ -1,0 +1,19 @@
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Generated report and runtime log
+weather_briefing.html
+weather_agent.log
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
